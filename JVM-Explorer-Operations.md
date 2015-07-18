@@ -14,6 +14,8 @@
 8) **Compile type**: javac + `jvm.jar` + `Java_class_source_code` = `Java_class_bytecode_v3`
 9) **Redefine type**: inject `Java_class_bytecode_v3` to JVM _(Java Instrumentation)_
 
+![JVM Explorer Operations](http://2.bp.blogspot.com/-y9NqAmAcvvQ/VaWFb7MsVvI/AAAAAAAACF8/SZciUqsA5qM/s1600/In-the-Future-Screens-Will-Correct-Our-Eyesight-Not-Glasses-or-Contacts-452117-2.jpg)
+
 ### Links:
 
 [http://mikelaud.blogspot.ru/2015/07/jvm-explorer-operations.html](http://mikelaud.blogspot.ru/2015/07/jvm-explorer-operations.html)
