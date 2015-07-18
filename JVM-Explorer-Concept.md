@@ -2,4 +2,4 @@
 
 ### Links:
 
-[http://mikelaud.blogspot.ru/2015/06/jvm-explorer-concept.html](http://mikelaud.blogspot.ru/2015/06/jvm-explorer-concept.html)
+[http://mikelaud.blogspot.com/2015/06/jvm-explorer-concept.html](http://mikelaud.blogspot.com/2015/06/jvm-explorer-concept.html)
