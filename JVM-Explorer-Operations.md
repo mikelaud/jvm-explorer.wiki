@@ -18,4 +18,4 @@
 
 ### Links:
 
-[http://mikelaud.blogspot.ru/2015/07/jvm-explorer-operations.html](http://mikelaud.blogspot.ru/2015/07/jvm-explorer-operations.html)
+[http://mikelaud.blogspot.com/2015/07/jvm-explorer-operations.html](http://mikelaud.blogspot.com/2015/07/jvm-explorer-operations.html)
