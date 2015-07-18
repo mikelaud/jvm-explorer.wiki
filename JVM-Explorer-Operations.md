@@ -1,6 +1,7 @@
 ### JVM Explorer Logger:
 
 1) **JVM connect**: local or remote _(Java Agent)_
+
 2) **Find type**: `Java_class_bytecode` in JVM
 3) **Log method**: add method logging to `Java_class_bytecode` _(ASM library)_
 4) **Retransform type**: inject `Java_class_bytecode_v2` back to JVM _(Java Instrumentation)_
